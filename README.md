@@ -1,4 +1,4 @@
-# 2D Arcade Neon Dodger (HTML5 Canvas)
+# 2D AULA - Arcade Neon Dodger (HTML5 Canvas)
 
 Um jogo arcade 2D viciante de sobrevivência construído em **HTML5 Canvas**, **Tailwind CSS** e **JavaScript puro**. O objetivo é desviar de obstáculos geométricos vermelhos enquanto coleta esferas azuis brilhantes em um campo de jogo dinâmico.
 
